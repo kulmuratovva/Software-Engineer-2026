@@ -1,0 +1,28 @@
+﻿
+> vite-react-typescript-starter@0.0.0 test
+> vitest run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/User/OneDrive - aues.kz/Desktop/Chanel/SE/project/Software-Engineer-2026[39m
+
+ [32mтЬУ[39m src/domain/explain.fixes.test.ts [2m([22m[2m6 tests[22m[2m)[22m[90m 11[2mms[22m[39m
+ [32mтЬУ[39m src/domain/explain.extra.test.ts [2m([22m[2m5 tests[22m[2m)[22m[90m 18[2mms[22m[39m
+ [32mтЬУ[39m src/domain/availability.test.ts [2m([22m[2m11 tests[22m[2m)[22m[90m 14[2mms[22m[39m
+ [32mтЬУ[39m src/domain/features.test.ts [2m([22m[2m10 tests[22m[2m)[22m[90m 18[2mms[22m[39m
+ [32mтЬУ[39m src/domain/p12.contract.test.ts [2m([22m[2m9 tests[22m[2m)[22m[90m 14[2mms[22m[39m
+ [32mтЬУ[39m src/domain/rules.test.ts [2m([22m[2m13 tests[22m[2m)[22m[90m 18[2mms[22m[39m
+ [32mтЬУ[39m src/domain/time.test.ts [2m([22m[2m7 tests[22m[2m)[22m[90m 9[2mms[22m[39m
+ [32mтЬУ[39m src/domain/explain.test.ts [2m([22m[2m37 tests[22m[2m)[22m[33m 2043[2mms[22m[39m
+   [33m[2mтЬУ[22m[39m runExplanation[2m > [22mreturns fallback when the adapter times out [33m2014[2mms[22m[39m
+ [32mтЬУ[39m src/components/ErrorBoundary.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[90m 151[2mms[22m[39m
+ [32mтЬУ[39m src/App.selection.test.tsx [2m([22m[2m1 test[22m[2m)[22m[33m 334[2mms[22m[39m
+   [33m[2mтЬУ[22m[39m R2: selection is not silently restored after filtering[2m > [22mdoes not re-select Auditorium B12 after it was filtered out and back in [33m332[2mms[22m[39m
+ [32mтЬУ[39m src/App.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[33m 441[2mms[22m[39m
+ [32mтЬУ[39m src/App.explain.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 796[2mms[22m[39m
+   [33m[2mтЬУ[22m[39m Explanation UI[2m > [22mcase 1: available room shows explanation text and label [33m341[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m      Tests [22m [1m[32m112 passed[39m[22m[90m (112)[39m
+[2m   Start at [22m 23:15:51
+[2m   Duration [22m 8.26s[2m (transform 1.13s, setup 0ms, collect 6.42s, tests 3.87s, environment 15.27s, prepare 5.39s)[22m
+
