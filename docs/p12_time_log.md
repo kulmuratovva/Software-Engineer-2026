@@ -33,6 +33,7 @@ Timer: phone stopwatch. I start it when I begin an activity and stop it when I s
 
 ## Notes (facts only)
 
+- Times were reconstructed from memory after the work; the stopwatch was not kept for every session.
 - Baseline before Practice #12: 11 test files, 103 tests passed (screenshot, Task 1).
 - Bolt read the rooms, rule order and messages correctly (checked against the code).
 - Bolt expected 55 tests (47 existing + 8 new); the real baseline was 103, so the plan was outdated.

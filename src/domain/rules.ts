@@ -8,12 +8,12 @@ export const INPUT_ERRORS = {
 
 export const DURATION_LIMIT_NOTE = `exceeds ${MAX_DURATION} min limit`;
 
-export const RECAP_RULES = [
+export const RECAP_RULES = Object.freeze([
   '00:00 ≤ start < end ≤ 24:00; start > current time.',
   `Duration ≤ ${MAX_DURATION} min (${MAX_DURATION} allowed).`,
   'Touching endpoints do not overlap.',
   'Blocked room is always unavailable.',
-];
+]);
 
 export const RULE_MESSAGES = {
   timeRange: `Times must stay within 00:00–24:00 (0–${MINUTE_CAP} minutes).`,
