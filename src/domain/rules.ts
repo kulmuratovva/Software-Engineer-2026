@@ -24,4 +24,5 @@ export const RULE_MESSAGES = {
   blocked: (roomName: string) => `${roomName} is currently blocked by the administrator.`,
   overlap: (label: string, start: number, end: number) =>
     `Overlaps existing booking "${label}" (${toHHMM(start)}–${toHHMM(end)}).`,
+  invalidBooking: 'Booking data is invalid, so availability cannot be confirmed.',
 };
